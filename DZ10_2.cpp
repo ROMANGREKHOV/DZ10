@@ -1,18 +1,20 @@
 #include <iostream>
 
-int swap(int* var1, int* var2);
+void swapp(int*, int*);
 
 int main() {
 	int a = 5, b = 8;
-	swap(&a,&b);
-	std::cout << "a: " << a << ' ' << "b: " << b;
+
+	std::cout << "a: " << a << ' ' << "b: " << b << '\n';
+
+	swapp(&a,&b);
+
+	std::cout << "a: " << a << ' ' << "b: " << b << '\n';
 
 	return EXIT_SUCCESS;
 }
-int swap(int* a, int* b) {
+void swapp(int* a, int* b) {
 	int c = *a;
 	*a = *b;
 	*b = c;
-	return *a, *b;
-
-};
+}
